@@ -1,0 +1,5 @@
+﻿Nombre,Cantidad,Componente
+"BAT1",1," Pila de 9 V"
+"D1",1,"Rojo LED"
+"S1",1," Pulsador"
+"R1",1,"470 Ω Resistencia"
